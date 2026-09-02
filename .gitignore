@@ -5,6 +5,10 @@
 *.pem
 *.key
 
+# --- agent-tool-generated (not project docs) ---
+AGENTS.md
+CLAUDE.md
+
 # --- python / backend ---
 backend/.venv/
 backend/__pycache__/
